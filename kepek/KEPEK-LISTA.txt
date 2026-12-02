@@ -1,0 +1,21 @@
+KÉPEK LISTÁJA — tedd a fájlokat ebbe a mappába pontosan ezekkel a nevekkel.
+Ha egy kép hiányzik, az oldalon egy 'Kép helye' doboz jelenik meg helyette.
+Javasolt: JPG, max. ~1600 px szélesség, 300 KB alatt (pl. squoosh.app-pal tömörítve).
+
+[HIÁNYZIK] profilozas-hero.jpg          4:5 álló     Profiling & Coaching hangulatkép
+[HIÁNYZIK] profilozas-1.jpg             4:3 fekvő    Hangulatkép: tisztánlátás, jegyzetek
+[HIÁNYZIK] coaching-1.jpg               4:5 álló     Coaching alkalom hangulatkép
+[KÉSZ]   masszazs-hero.jpg            4:5 álló     Masszázs hangulatkép
+[HIÁNYZIK] masszazs-1.jpg               4:3 fekvő    Masszázskezelés közben
+[KÉSZ]   mercedesz-foto.jpg           1:1 négyzet  Portré Mercédeszről (kör alakban jelenik meg)
+[HIÁNYZIK] fooldal-1.jpg                4:5 álló     Hangulatkép: köd, természet, átalakulás
+[HIÁNYZIK] fooldal-2.jpg                4:3 fekvő    Hangulatkép: nyugalom, önreflexió
+[HIÁNYZIK] modszer-profilozas.jpg       4:3 fekvő    Profiling & Coaching hangulatkép
+[KÉSZ]   modszer-masszazs.jpg         4:3 fekvő    Masszázs hangulatkép
+[KÉSZ]   fooldal-rolam.jpg            4:5 álló     Mercédesz munka közben
+[HIÁNYZIK] rolam-1.jpg                  4:5 álló     Hangulatkép: vihar, változás
+[HIÁNYZIK] rolam-2.jpg                  4:3 fekvő    Hangulatkép: útkeresés
+[HIÁNYZIK] rolam-3.jpg                  4:5 álló     Mercédesz masszázs közben
+[HIÁNYZIK] rolam-4.jpg                  4:3 fekvő    Hangulatkép: felismerés, új irány
+
+og-image.jpg                 1200x630     Megosztási előnézet (Facebook/Messenger) [KÉSZ]
